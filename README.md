@@ -68,7 +68,7 @@ php spark routes
 
 Selanjutnya coba akses route yang telah dibuat dengan mengakses alamat url http://localhost:8080/about 
 
-<img src="img/10.png" width="450">
+<img src="img/.png" width="450">
 
 Ketika diakses akan mucul tampilan error 404 file not found, itu artinya file/page tersebut tidak ada. Untuk dapat mengakses halaman tersebut, harus dibuat terlebih dahulu Contoller yang sesuai dengan routing yang dibuat yaitu Contoller Page. 
 
@@ -544,4 +544,4 @@ Kemudian ubah file app/view/about.php
 ```
 Selanjutnya refresh tampilan pada alamat http://localhost:8080/about 
 
-<img src="img/16.png" width="450"> 
+<img src="img/10.png" width="450"> 
